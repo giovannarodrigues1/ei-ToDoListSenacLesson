@@ -5,7 +5,9 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Roboto Mono', monospace;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F3F6FF;
+    
 }
 
 /* ===============================
@@ -14,6 +16,11 @@
 =============================== */
 :root {
     /* TODO: criar cores do projeto */
+    --bg-color: #F3F6FF;
+    --blue: #125BFC;
+    --green: #00A456;
+    --purple: #941AFB;
+    --gray: #A8AFC4;
 }
 
 /* ===============================
@@ -50,7 +57,21 @@ body {
    👉 Criar layout dos CARDS
 =============================== */
 .stats {
-    margin: 20px 0;
+    margin: 30px 0;
+    flex-direction: row;
+    display: flex;
+    gap: 20px;
+}
+
+.cards{
+    border: 1px solid var(--gray);
+    text-align: center;
+    padding: 20px;
+    border-radius: 16px;
+    min-width: 100px;
+    height: 70px;
+    flex: 1;
+    
 }
 
 /* ===============================
@@ -64,6 +85,8 @@ body {
 .add-task input {
     flex: 1;
     padding: 10px;
+    border-radius: 12px;
+    border: #A8AFC4 1.3px solid;
 }
 
 .btn-add {
@@ -76,7 +99,29 @@ body {
 =============================== */
 .filters {
     margin: 20px 0;
+    border: #A8AFC4 1px solid;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+
 }
+
+.filter-active{
+    background: linear-gradient() ;
+}
+
+button{
+    width: 150px;
+    height: 35px;
+    border-radius: 12px;
+    padding: 10px 16px;
+
+}
+
 
 /* ===============================
    🎯 DESAFIO 6 (CSS)
